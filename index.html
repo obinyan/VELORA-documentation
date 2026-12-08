@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELORA theme documentation</title>
+<style>
+body{font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;margin:0;background:#fff}
+header{background:#050505;color:#fff;padding:40px 24px}
+header h1{margin:0;letter-spacing:.2em;font-size:28px}
+header p{margin:8px 0 0;opacity:.8}
+main{max-width:860px;margin:0 auto;padding:24px}
+nav{background:#f4f2ef;padding:16px 20px;margin:24px 0}
+nav a{margin-right:16px;color:#111}
+h2{margin-top:48px;border-bottom:1px solid #ddd;padding-bottom:8px}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+td,th{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#f7f7f7}
+code{background:#f1f1f1;padding:1px 5px;border-radius:3px}
+</style></head><body>
+<header><h1>VELORA</h1><p>Theme documentation · Version 0.3.9 · by Plug-Net Web Enterprise</p></header>
+<main>
+<nav><a href="#install">Install</a><a href="#setup">First-time setup</a><a href="#pages">Pages</a><a href="#settings">Settings</a><a href="#accounts">Accounts and checkout</a><a href="#faq">FAQ</a><a href="#support">Support</a></nav>
+
+<p>VELORA is a fashion and accessories theme for Shopify Online Store 2.0. It works for any country, currency and language. Payments, shipping, taxes and currencies are set in your own Shopify admin, not in the theme.</p>
+
+<h2 id="install">1. Install the theme</h2>
+<ol>
+<li>In Shopify admin go to <strong>Online Store → Themes</strong>.</li>
+<li>Add the theme (from the Theme Store, or <strong>Add theme → Upload zip file</strong>).</li>
+<li>Click <strong>Customize</strong> to open the theme editor. Publish only when you are happy with the result.</li>
+</ol>
+
+<h2 id="setup">2. First-time setup</h2>
+<ol>
+<li><strong>Menus</strong> (Content → Menus): fill the Main menu. Extra top-level links go into a "More" dropdown; links with sub-links become dropdowns. Create one menu per footer column, then pick it in each footer column block.</li>
+<li><strong>Pages</strong> (Content → Pages): create About, Contact, Wishlist and policy pages. Choose the matching template: <code>page.about</code>, <code>page.contact</code>, <code>page.wishlist</code>. The Wishlist page handle must be <code>wishlist</code>.</li>
+<li><strong>Announcement bar</strong>: edit the message. The three right-hand links (for example Track order, Help) appear once each has a URL.</li>
+<li><strong>Home page</strong>: upload a transparent PNG for the hero, three category images and the social gallery images. Images are uploaded by hand; themes cannot read social feeds.</li>
+<li><strong>Footer</strong>: add your social links. The currency and language selectors appear automatically when you sell in more than one country or language (Settings → Markets).</li>
+<li><strong>Store settings</strong>: set currency, payments, shipping and taxes in Shopify settings. The theme works with whatever you choose.</li>
+</ol>
+
+<h2 id="pages">3. Pages included</h2>
+<table>
+<tr><th>Page</th><th>Notes</th></tr>
+<tr><td>Home</td><td>Hero, category strip, new-season block, benefits, best-of products, social gallery.</td></tr>
+<tr><td>Collection</td><td>Banner, filter sidebar (price slider, color swatches), 2–4 columns, numbered pages.</td></tr>
+<tr><td>Product</td><td>Gallery with thumbnails, rating, color swatches, tabs, trust strip, recommendations.</td></tr>
+<tr><td>Cart</td><td>Quantity steppers, discount field, totals, free-delivery progress bar.</td></tr>
+<tr><td>About</td><td>Page banner plus "Our story" with value icons (template <code>page.about</code>).</td></tr>
+<tr><td>Contact</td><td>Form, contact details, social icons (template <code>page.contact</code>).</td></tr>
+<tr><td>Blog and article</td><td>Card grid; article with reading time.</td></tr>
+<tr><td>Search, collections list, 404, password, gift card</td><td>Included, same style as the rest of the theme.</td></tr>
+</table>
+
+<h2 id="settings">4. Settings worth knowing</h2>
+<table>
+<tr><th>What</th><th>Where</th></tr>
+<tr><td>Free-delivery progress bar (0 hides it). Enter the amount in your default currency; it is converted for shoppers using another currency.</td><td>Cart page → Cart section</td></tr>
+<tr><td>Discount code field (the discount is applied at checkout)</td><td>Cart page → Cart section</td></tr>
+<tr><td>Hero image size, position and text distance from the edge (desktop and mobile)</td><td>Hero section</td></tr>
+<tr><td>Icons or text labels in the header, sticky header</td><td>Header section</td></tr>
+<tr><td>Products per row, image shape, wishlist heart</td><td>Collection section</td></tr>
+<tr><td>"Add to cart" on cards for products with several options</td><td>Theme settings → Product cards</td></tr>
+<tr><td>Star rating and review count</td><td>Product page → Rating block. Reads the standard review fields (<code>reviews.rating</code>, <code>reviews.rating_count</code>) written by review apps such as Shopify's Product Reviews.</td></tr>
+<tr><td>Tabs (Description, Details, Shipping &amp; Returns)</td><td>Product page → add "Description tab" blocks</td></tr>
+<tr><td>Color swatches</td><td>Set up swatches on your product options and in the Search &amp; Discovery app</td></tr>
+<tr><td>Section fonts</td><td>Tick "Override section fonts" in that section first</td></tr>
+</table>
+
+<h2 id="accounts">5. Accounts, checkout, newsletter and contact form</h2>
+<ul>
+<li><strong>Checkout</strong> is Shopify's own. The theme provides the cart, which hands over to checkout.</li>
+<li><strong>Customer accounts:</strong> with Shopify's new customer accounts, Shopify hosts the account area and the theme's account icon links to it. The theme's own account pages are used only if you choose <em>classic</em> customer accounts (Settings → Customer accounts).</li>
+<li><strong>Newsletter:</strong> sign-ups appear in Shopify admin under Customers, marked as subscribed to email marketing.</li>
+<li><strong>Contact form:</strong> messages are sent to your store's contact email.</li>
+</ul>
+
+<h2 id="faq">6. FAQ</h2>
+<p><strong>The announcement bar links do not show.</strong> Each link appears only when its URL is filled in.</p>
+<p><strong>The wishlist is empty on another device.</strong> The wishlist is saved in the visitor's browser and does not follow a customer between devices.</p>
+<p><strong>The discount code does not change the cart total.</strong> The code is stored and the discount appears at checkout.</p>
+<p><strong>The currency or language selector is missing.</strong> It appears only when you sell in more than one country or language (Settings → Markets).</p>
+<p><strong>Stars do not show on the product page.</strong> Add a review app that writes Shopify's standard review fields, and add the Rating block.</p>
+
+<h2 id="support">7. Support</h2>
+<p>Email <a href="mailto:plugnetwebenterprise@gmail.com">plugnetwebenterprise@gmail.com</a> with your store address and a description or screenshot of the problem.</p>
+</main></body></html>
